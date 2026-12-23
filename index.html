@@ -9,6 +9,8 @@
 <body>
   <div id="game-container">
     <header id="hud">
+      <div class="hud-item">Time: <span id="hud-time">01:00</span></div>
+      <div class="hud-item">Score: <span id="hud-score">0</span></div>
       <div class="hud-item">Distance: <span id="hud-distance">0m</span></div>
       <div class="hud-item">Combo: <span id="hud-combo">0</span></div>
       <div class="hud-item">Accuracy: <span id="hud-accuracy">100%</span></div>
@@ -17,7 +19,9 @@
     <canvas id="gameCanvas" width="960" height="540"></canvas>
 
     <footer id="controls-hint">
-      Press <strong>Space</strong> to row on the beat
+      <strong>Space / W / ↑</strong>: Hold on <em>IN</em>, Release on <em>OUT</em> &nbsp;|&nbsp;
+      <strong>Shift</strong>: Power 10 (6+ Combo) &nbsp;|&nbsp;
+      <strong>P</strong>: Pause &nbsp;|&nbsp; <strong>R</strong>: Reset
     </footer>
   </div>
 
